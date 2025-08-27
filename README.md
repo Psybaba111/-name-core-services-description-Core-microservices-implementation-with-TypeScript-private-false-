@@ -1,0 +1,1 @@
+# -name-core-services-description-Core-microservices-implementation-with-TypeScript-private-false-
